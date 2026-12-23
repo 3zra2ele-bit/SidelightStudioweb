@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SideLight Studio — Games from the edge of the light</title>
+  <meta name="description" content="SideLight Studio is an independent game studio. Play UNION10 — Old Pc, Old Year, a PS1-style Arabic horror mystery, on Android and Windows. Echo in 8 Realms is in development.">
+  <meta name="theme-color" content="#060d10">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / social preview. After deploying, make og:image absolute (see README.md). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SideLight Studio">
+  <meta property="og:title" content="SideLight Studio — Games from the edge of the light">
+  <meta property="og:description" content="Play UNION10 — Old Pc, Old Year, a PS1-style Arabic horror mystery, on Android and Windows. Echo in 8 Realms is in development.">
+  <meta property="og:image" content="assets/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SideLight Studio — Old Pc, Old Year out now, Echo in 8 Realms in development">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SideLight Studio — Games from the edge of the light">
+  <meta name="twitter:description" content="Play UNION10 — Old Pc, Old Year, a PS1-style Arabic horror mystery, on Android and Windows. Echo in 8 Realms is in development.">
+  <meta name="twitter:image" content="assets/brand/og-image.png">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">
+    <span class="t-en" lang="en">Skip to content</span><span class="t-ar" lang="ar">تخطَّ إلى المحتوى</span>
+  </a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="SideLight Studio — back to top" data-i18n="aria-label" data-en="SideLight Studio — back to top" data-ar="سايدلايت ستوديو — العودة لأعلى الصفحة">
+        <img class="brand-mark" src="assets/brand/logo-mark.webp" alt="" width="46" height="44" decoding="async">
+        <span class="brand-type" aria-hidden="true">
+          <span class="brand-name">SIDE<span class="brand-name-gold">LIGHT</span></span>
+          <span class="brand-sub">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation" data-i18n="aria-label" data-en="Primary navigation" data-ar="التنقل الرئيسي">
+        <a href="#union10">UNION10</a>
+        <a href="#screenshots"><span class="t-en" lang="en">Screenshots</span><span class="t-ar" lang="ar">صور من اللعبة</span></a>
+        <a href="#echo">Echo in 8 Realms</a>
+        <a href="#about"><span class="t-en" lang="en">The Studio</span><span class="t-ar" lang="ar">الاستوديو</span></a>
+        <a class="nav-cta" href="#download">
+          <span class="t-en" lang="en">Download</span><span class="t-ar" lang="ar">تحميل اللعبة</span>
+        </a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n="aria-label" data-en="Language" data-ar="اللغة">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ar" aria-pressed="false" lang="ar">العربية</button>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="sr-only" data-en="Menu" data-ar="القائمة">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =============================== HERO =============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span class="t-en" lang="en">Independent game studio · Arabic horror &amp; mystery</span>
+          <span class="t-ar" lang="ar">استوديو ألعاب مستقل · رعب وغموض بالعربي</span>
+        </p>
+        <h1 class="hero-title reveal" id="hero-title">
+          <span class="t-en" lang="en">Games from the edge of the <em>light</em>.</span>
+          <span class="t-ar" lang="ar">ألعاب من على حدّ <em>الضوء</em>.</span>
+        </h1>
+        <p class="hero-lead reveal">
+          <span class="t-en" lang="en">SideLight Studio makes atmospheric, story-driven games with an Arabic voice — strange places, old screens, and stories that stay with you after the CRT goes dark.</span>
+          <span class="t-ar" lang="ar">سايدلايت ستوديو بتصنع ألعاب جوّانية وقصصية بصوت عربي — أماكن غريبة، وشاشات قديمة، وحكايات بتفضل معاك حتى بعد ما شاشة الـ CRT تنطفئ.</span>
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn--primary" href="#union10">
+            <span class="t-en" lang="en">Play UNION10</span><span class="t-ar" lang="ar">العب UNION10</span>
+            <svg class="icon dir-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#echo">
+            <span class="t-en" lang="en">Echo in 8 Realms — coming soon</span><span class="t-ar" lang="ar">Echo in 8 Realms — قريبًا</span>
+          </a>
+        </div>
+
+        <div class="hero-cards reveal">
+          <a class="hero-card hero-card--union" href="#union10">
+            <span class="hero-card-status"><span class="pulse pulse--gold" aria-hidden="true"></span><span class="t-en" lang="en">Out now · Demo</span><span class="t-ar" lang="ar">متاحة دلوقتي · نسخة تجريبية</span></span>
+            <span class="hero-card-title">UNION10 <span class="hero-card-sub">— Old Pc, Old Year</span></span>
+            <span class="hero-card-meta"><span class="t-en" lang="en">Android &amp; Windows</span><span class="t-ar" lang="ar">أندرويد وويندوز</span>
+              <svg class="icon dir-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="hero-card hero-card--echo" href="#echo">
+            <span class="hero-card-status"><span class="pulse pulse--blue" aria-hidden="true"></span><span class="t-en" lang="en">In development</span><span class="t-ar" lang="ar">قيد التطوير</span></span>
+            <span class="hero-card-title">Echo in 8 Realms</span>
+            <span class="hero-card-meta"><span class="t-en" lang="en">Coming soon</span><span class="t-ar" lang="ar">قريبًا</span>
+              <svg class="icon dir-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================== UNION10 ============================== -->
+    <section class="section section--union" id="union10" aria-labelledby="union-title">
+      <div class="container">
+        <div class="union-top">
+          <div class="union-cover reveal">
+            <figure class="cover-frame">
+              <div class="cover-screen">
+                <img src="assets/img/old-pc-old-year-cover.webp" alt="UNION10 — Old Pc, Old Year cover art: a glowing retro PC and CRT monitor on a desk" data-i18n="alt" data-en="UNION10 — Old Pc, Old Year cover art: a glowing retro PC and CRT monitor on a desk" data-ar="غلاف UNION10 — Old Pc, Old Year: كمبيوتر قديم وشاشة CRT بتلمع على مكتب" width="1024" height="1024" fetchpriority="high" decoding="async">
+              </div>
+              <figcaption class="cover-caption">
+                <span class="cover-live"><span class="pulse pulse--teal" aria-hidden="true"></span><span class="mono">M-13 · SIGNAL LIVE</span></span>
+                <span class="cover-note"><span class="t-en" lang="en">Old Pc, Old Year</span><span class="t-ar" lang="ar">Old Pc, Old Year</span></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="union-info">
+            <p class="eyebrow eyebrow--gold reveal">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span class="t-en" lang="en">Out now · Playable demo</span>
+              <span class="t-ar" lang="ar">متاحة دلوقتي · نسخة تجريبية</span>
+            </p>
+            <h2 class="game-title reveal" id="union-title">
+              <span class="game-title-main">UNION10</span>
+              <span class="game-title-sub">Old Pc, Old Year</span>
+            </h2>
+            <p class="game-title-ar reveal"><span class="chip chip--teal" lang="ar" dir="rtl">الخميس الأزرق</span></p>
+            <p class="game-lead reveal">
+              <span class="t-en" lang="en">It's 1993, and the computer on the desk is a haunted M-13. UNION10 is a PS1-style Arabic horror mystery played entirely through a retro PC: a full desktop, an old browser, a chat client, files full of clues, and puzzles that don't solve themselves. Five chapters, multiple endings — and an intruder who doesn't wait for you to finish reading. Every launch starts the night over: nothing is saved.</span>
+              <span class="t-ar" lang="ar">السنة 1993، والكمبيوتر اللي على المكتب جهاز M-13 مسكون. UNION10 لغز رعب عربي بأسلوب بلايستيشن 1 بتلعبه بالكامل من جوه كمبيوتر قديم: سطح مكتب كامل، متصفح قديم، شات، ملفات مليانة خيوط، وألغاز مش هتتحل لوحدها. خمسة فصول ونهايات متعددة — وحد غريب مش مستنيك تخلص قراءة. وكل مرة تفتح اللعبة تبدأ الليلة من الأول: مفيش حفظ.</span>
+            </p>
+            <ul class="tag-list reveal" aria-label="Game facts" data-i18n="aria-label" data-en="Game facts" data-ar="معلومات عن اللعبة">
+              <li><span class="t-en" lang="en">PS1-style</span><span class="t-ar" lang="ar">بأسلوب PS1</span></li>
+              <li><span class="t-en" lang="en">Arabic horror &amp; mystery</span><span class="t-ar" lang="ar">رعب وغموض بالعربي</span></li>
+              <li><span class="t-en" lang="en">5 chapters</span><span class="t-ar" lang="ar">5 فصول</span></li>
+              <li><span class="t-en" lang="en">Multiple endings</span><span class="t-ar" lang="ar">نهايات متعددة</span></li>
+              <li><span class="t-en" lang="en">No saving</span><span class="t-ar" lang="ar">بدون حفظ</span></li>
+            </ul>
+            <div class="hero-actions reveal">
+              <a class="btn btn--primary" href="#download">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="t-en" lang="en">Download UNION10</span><span class="t-ar" lang="ar">تحميل UNION10</span>
+              </a>
+              <a class="btn btn--ghost" href="#screenshots">
+                <span class="t-en" lang="en">See screenshots</span><span class="t-ar" lang="ar">شوف الصور</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature cards -->
+        <ul class="feature-grid" role="list">
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 20h8M12 16v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3><span class="t-en" lang="en">A haunted 1993 PC</span><span class="t-ar" lang="ar">كمبيوتر 1993 المسكون</span></h3>
+            <p><span class="t-en" lang="en">The whole game lives inside M-13: a retro desktop, a browser, a chat client, files and a command prompt.</span><span class="t-ar" lang="ar">اللعبة كلها جوه M-13: سطح مكتب قديم، متصفح، شات، ملفات وموجّه أوامر.</span></p>
+          </li>
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3><span class="t-en" lang="en">Puzzles &amp; clues</span><span class="t-ar" lang="ar">ألغاز وخيوط</span></h3>
+            <p><span class="t-en" lang="en">Read the files, dig through old pages and connect the dots yourself — nothing is highlighted for you.</span><span class="t-ar" lang="ar">اقرأ الملفات، فتّش في الصفحات القديمة، واربط الخيوط بنفسك — مفيش حاجة متلوّنة لك.</span></p>
+          </li>
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3 2.8 19.5h18.4L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+            <h3><span class="t-en" lang="en">Someone is coming</span><span class="t-ar" lang="ar">في حد جاي</span></h3>
+            <p><span class="t-en" lang="en">When the alert hits, hide under the table — and stay out of sight until it's safe.</span><span class="t-ar" lang="ar">لما التحذير يظهر، اختبئ تحت الترابيزة — وابقَ بعيد عن النظر لحد ما تعدّي.</span></p>
+          </li>
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5.5c2.7 1.1 5.4 1.1 8 .2 2.6.9 5.3.9 8-.2v12c-2.7 1.1-5.4 1.1-8 .2-2.6.9-5.3.9-8-.2v-12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 5.7v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <h3><span class="t-en" lang="en">Five chapters, multiple endings</span><span class="t-ar" lang="ar">خمسة فصول ونهايات متعددة</span></h3>
+            <p><span class="t-en" lang="en">A complete horror-mystery arc — with more than one way for the night to end.</span><span class="t-ar" lang="ar">قصة رعب وغموض كاملة — وأكتر من طريقة تنتهي بيها الليلة.</span></p>
+          </li>
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 9h4M7 12h7M7 15h5M16 9l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3><span class="t-en" lang="en">PS1-era atmosphere</span><span class="t-ar" lang="ar">أجواء بلايستيشن 1</span></h3>
+            <p><span class="t-en" lang="en">Low-res textures, dithering and a CRT glow tuned to feel like 1993.</span><span class="t-ar" lang="ar">خامات بدقة قديمة وديزرينج وإضاءة CRT تحسّسك إنك في 1993.</span></p>
+          </li>
+          <li class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M19 12a7 7 0 1 1-2.05-4.95" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M19 4.5v4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3><span class="t-en" lang="en">No saves. Fresh night, every launch.</span><span class="t-ar" lang="ar">مفيش حفظ. كل تشغيل ليلة جديدة.</span></h3>
+            <p><span class="t-en" lang="en">Close the game and the night resets — every launch starts clean.</span><span class="t-ar" lang="ar">اقفل اللعبة والليلة ترجع من الأول — كل تشغيل بيبدأ نضيف.</span></p>
+          </li>
+        </ul>
+
+        <!-- Download cards -->
+        <div class="download reveal" id="download">
+          <div class="download-head">
+            <p class="eyebrow eyebrow--gold"><span class="eyebrow-dot" aria-hidden="true"></span><span class="t-en" lang="en">Download</span><span class="t-ar" lang="ar">تحميل</span></p>
+            <h3 class="section-title section-title--sm" id="download-title">
+              <span class="t-en" lang="en">Play UNION10 on Android or Windows</span>
+              <span class="t-ar" lang="ar">العب UNION10 على أندرويد أو ويندوز</span>
+            </h3>
+            <p class="section-lead">
+              <span class="t-en" lang="en">Pick your platform below. Both packages are the full demo build, kept up to date with our latest fixes.</span>
+              <span class="t-ar" lang="ar">اختار المنصة بتاعتك من تحت. الحزمتين هما النسخة التجريبية الكاملة، ومحدّثين بآخر الإصلاحات.</span>
+            </p>
+          </div>
+
+          <div class="dl-grid">
+            <article class="dl-card dl-card--android" aria-labelledby="dl-android-title">
+              <div class="dl-card-top">
+                <span class="dl-platform-icon dl-platform-icon--teal" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="28" height="28"><path d="M5 9.5h14v7.2a2 2 0 0 1-2 2h-1v2.3a1.2 1.2 0 0 1-2.4 0v-2.3h-3.2v2.3a1.2 1.2 0 0 1-2.4 0v-2.3h-1a2 2 0 0 1-2-2V9.5Zm-2.1 0A1.1 1.1 0 0 1 4 10.6v5.6a1.1 1.1 0 0 1-2.2 0v-5.6a1.1 1.1 0 0 1 1.1-1.1Zm18.2 0a1.1 1.1 0 0 1 1.1 1.1v5.6a1.1 1.1 0 0 1-2.2 0v-5.6a1.1 1.1 0 0 1 1.1-1.1ZM6.2 8.2a5.9 5.9 0 0 1 11.6 0H6.2Zm3.4-2.3a.8.8 0 1 0 0-1.6.8.8 0 0 0 0 1.6Zm4.8 0a.8.8 0 1 0 0-1.6.8.8 0 0 0 0 1.6Z" fill="currentColor"/></svg>
+                </span>
+                <span class="badge badge--teal"><span class="t-en" lang="en">Android · APK</span><span class="t-ar" lang="ar">أندرويد · APK</span></span>
+              </div>
+              <h4 id="dl-android-title"><span class="t-en" lang="en">Android phone or tablet</span><span class="t-ar" lang="ar">موبايل أو تابلت أندرويد</span></h4>
+              <ul class="dl-specs" role="list">
+                <li><span class="t-en" lang="en">Size: 95.6 MB</span><span class="t-ar" lang="ar">الحجم: 95.6 ميجابايت</span></li>
+                <li><span class="t-en" lang="en">Android 7.0 or newer</span><span class="t-ar" lang="ar">أندرويد 7.0 أو أحدث</span></li>
+                <li><span class="t-en" lang="en">64-bit ARM devices only (arm64-v8a)</span><span class="t-ar" lang="ar">أجهزة ARM 64 بت فقط (arm64-v8a)</span></li>
+              </ul>
+              <p class="dl-desc">
+                <span class="t-en" lang="en">Download the APK and open it on your device to install. If your phone asks, allow installs from your browser or file manager.</span>
+                <span class="t-ar" lang="ar">نزّل ملف الـ APK وافتحه على جهازك عشان تثبّته. لو الموبايل طلب إذن، اسمح بالتثبيت من المتصفح أو مدير الملفات.</span>
+              </p>
+              <a class="btn btn--primary btn--block" href="downloads/old-pc-old-year-android.apk" download type="application/vnd.android.package-archive">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="t-en" lang="en">Download APK · 95.6 MB</span><span class="t-ar" lang="ar">تحميل APK · 95.6 ميجابايت</span>
+              </a>
+              <details class="dl-hash">
+                <summary><span class="t-en" lang="en">SHA-256 checksum</span><span class="t-ar" lang="ar">بصمة الملف SHA-256</span></summary>
+                <code>d83abbca298f03ece158886a1e12ad06ca003e458338459cb2eb294c47c3e876</code>
+              </details>
+            </article>
+
+            <article class="dl-card dl-card--windows" aria-labelledby="dl-windows-title">
+              <div class="dl-card-top">
+                <span class="dl-platform-icon dl-platform-icon--gold" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 5.2 10.4 4v7.3H3V5.2Zm0 7.3h7.4V20L3 18.8V12.5Zm8.6-8.7L21 3v8.3h-9.4V3.8Zm0 9.1H21V21l-9.4-1.3v-6.8Z" fill="currentColor"/></svg>
+                </span>
+                <span class="badge badge--gold"><span class="t-en" lang="en">Windows · ZIP</span><span class="t-ar" lang="ar">ويندوز · ZIP</span></span>
+              </div>
+              <h4 id="dl-windows-title"><span class="t-en" lang="en">Windows 10 / 11 (64-bit)</span><span class="t-ar" lang="ar">ويندوز 10 / 11 (64 بت)</span></h4>
+              <ul class="dl-specs" role="list">
+                <li><span class="t-en" lang="en">Size: 65.8 MB</span><span class="t-ar" lang="ar">الحجم: 65.8 ميجابايت</span></li>
+                <li><span class="t-en" lang="en">Windows 10 or 11, 64-bit</span><span class="t-ar" lang="ar">ويندوز 10 أو 11، 64 بت</span></li>
+                <li><span class="t-en" lang="en">WebView2 runtime required (loader included)</span><span class="t-ar" lang="ar">محتاج WebView2 runtime (الملف مرفق)</span></li>
+              </ul>
+              <p class="dl-desc">
+                <span class="t-en" lang="en">Unzip the folder anywhere and run OPOY.exe — no installation. Keep OPOY.pck, godot_wry_union10.dll and WebView2Loader.dll in the same folder as the game.</span>
+                <span class="t-ar" lang="ar">فك ضغط الفولدر في أي مكان وشغّل OPOY.exe — من غير تثبيت. سيب OPOY.pck و godot_wry_union10.dll و WebView2Loader.dll في نفس فولدر اللعبة.</span>
+              </p>
+              <a class="btn btn--primary btn--block" href="downloads/old-pc-old-year-windows.zip" download type="application/zip">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="t-en" lang="en">Download ZIP · 65.8 MB</span><span class="t-ar" lang="ar">تحميل ZIP · 65.8 ميجابايت</span>
+              </a>
+              <details class="dl-hash">
+                <summary><span class="t-en" lang="en">SHA-256 checksum</span><span class="t-ar" lang="ar">بصمة الملف SHA-256</span></summary>
+                <code>4a00962a21c82fade701b08dc5a47d536daa76f3c8a404cebcd8f324145141e7</code>
+              </details>
+            </article>
+          </div>
+
+          <p class="download-note">
+            <span class="t-en" lang="en"><strong>Good to know:</strong> the demo build never saves progress — every launch starts a fresh session. The in-game Discord login opens in your default browser and needs an internet connection.</span>
+            <span class="t-ar" lang="ar"><strong>خد بالك:</strong> النسخة التجريبية مش بتحفظ تقدمك — كل تشغيل بيبدأ جلسة جديدة. تسجيل الدخول لـ Discord جوه اللعبة بيفتح في المتصفح ومحتاج اتصال إنترنت.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SCREENSHOTS ============================ -->
+    <section class="section section--shots" id="screenshots" aria-labelledby="shots-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span><span class="t-en" lang="en">Screenshots</span><span class="t-ar" lang="ar">صور من اللعبة</span></p>
+          <h2 class="section-title reveal" id="shots-title"><span class="t-en" lang="en">Inside UNION10</span><span class="t-ar" lang="ar">جوه UNION10</span></h2>
+          <p class="section-lead reveal">
+            <span class="t-en" lang="en">Real captures from the demo — the M-13 desktop, the old browser, the files, the alerts and the places you hide. Tap any shot to view it larger.</span>
+            <span class="t-ar" lang="ar">لقطات حقيقية من النسخة التجريبية — سطح مكتب M-13، المتصفح القديم، الملفات، التحذيرات، والأماكن اللي بتختبئ فيها. اضغط على أي صورة لعرضها بحجم أكبر.</span>
+          </p>
+        </div>
+
+        <ul class="gallery" role="list">
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/desktop.webp" data-caption-en="The M-13 desktop" data-caption-ar="سطح مكتب M-13" data-alt-en="The retro in-game desktop of the M-13 computer with the file manager open" data-alt-ar="سطح مكتب M-13 القديم جوه اللعبة ونافذة الملفات مفتوحة" aria-label="Open screenshot: The M-13 desktop" data-i18n="aria-label" data-en="Open screenshot: The M-13 desktop" data-ar="افتح الصورة: سطح مكتب M-13">
+              <img src="assets/img/desktop.webp" alt="The retro in-game desktop of the M-13 computer with the file manager open" data-i18n="alt" data-en="The retro in-game desktop of the M-13 computer with the file manager open" data-ar="سطح مكتب M-13 القديم جوه اللعبة ونافذة الملفات مفتوحة" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">The M-13 desktop</span><span class="t-ar" lang="ar">سطح مكتب M-13</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/browser.webp" data-caption-en="An old browser, an older archive" data-caption-ar="متصفح قديم وأرشيف أقدم" data-alt-en="The in-game UNION-NET 1.2 browser showing a 1993 company registry page" data-alt-ar="متصفح UNION-NET 1.2 جوه اللعبة بيعرض صفحة سجل شركة من 1993" aria-label="Open screenshot: An old browser, an older archive" data-i18n="aria-label" data-en="Open screenshot: An old browser, an older archive" data-ar="افتح الصورة: متصفح قديم وأرشيف أقدم">
+              <img src="assets/img/browser.webp" alt="The in-game UNION-NET 1.2 browser showing a 1993 company registry page" data-i18n="alt" data-en="The in-game UNION-NET 1.2 browser showing a 1993 company registry page" data-ar="متصفح UNION-NET 1.2 جوه اللعبة بيعرض صفحة سجل شركة من 1993" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">An old browser, an older archive</span><span class="t-ar" lang="ar">متصفح قديم وأرشيف أقدم</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/alert.webp" data-caption-en="Hide. Now." data-caption-ar="اختبئ... دلوقتي" data-alt-en="Red glitch alert screen warning that someone is coming and to hide under the table" data-alt-ar="شاشة تحذير حمراء بتقول إن في حد جاي وتطلب الاختباء تحت الترابيزة" aria-label="Open screenshot: Hide. Now." data-i18n="aria-label" data-en="Open screenshot: Hide. Now." data-ar="افتح الصورة: اختبئ... دلوقتي">
+              <img src="assets/img/alert.webp" alt="Red glitch alert screen warning that someone is coming and to hide under the table" data-i18n="alt" data-en="Red glitch alert screen warning that someone is coming and to hide under the table" data-ar="شاشة تحذير حمراء بتقول إن في حد جاي وتطلب الاختباء تحت الترابيزة" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Hide. Now.</span><span class="t-ar" lang="ar">اختبئ... دلوقتي</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/receipts.webp" data-caption-en="Files and receipts" data-caption-ar="ملفات وإيصالات" data-alt-en="The receipts folder on M-13, full of Arabic text clues" data-alt-ar="فولدر الإيصالات على M-13، مليان خيوط مكتوبة بالعربي" aria-label="Open screenshot: Files and receipts" data-i18n="aria-label" data-en="Open screenshot: Files and receipts" data-ar="افتح الصورة: ملفات وإيصالات">
+              <img src="assets/img/receipts.webp" alt="The receipts folder on M-13, full of Arabic text clues" data-i18n="alt" data-en="The receipts folder on M-13, full of Arabic text clues" data-ar="فولدر الإيصالات على M-13، مليان خيوط مكتوبة بالعربي" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Files and receipts</span><span class="t-ar" lang="ar">ملفات وإيصالات</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/start-menu.webp" data-caption-en="Apps, chat and a command prompt" data-caption-ar="تطبيقات وشات وموجّه أوامر" data-alt-en="The start menu open over the in-game desktop with the apps list and command prompt" data-alt-ar="قائمة ابدأ مفتوحة على سطح المكتب مع قائمة التطبيقات وموجّه الأوامر" aria-label="Open screenshot: Apps, chat and a command prompt" data-i18n="aria-label" data-en="Open screenshot: Apps, chat and a command prompt" data-ar="افتح الصورة: تطبيقات وشات وموجّه أوامر">
+              <img src="assets/img/start-menu.webp" alt="The start menu open over the in-game desktop with the apps list and command prompt" data-i18n="alt" data-en="The start menu open over the in-game desktop with the apps list and command prompt" data-ar="قائمة ابدأ مفتوحة على سطح المكتب مع قائمة التطبيقات وموجّه الأوامر" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Apps, chat and a command prompt</span><span class="t-ar" lang="ar">تطبيقات وشات وموجّه أوامر</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/mobile.webp" data-caption-en="Touch controls on Android" data-caption-ar="أزرار اللمس على أندرويد" data-alt-en="Android touch controls over the M-13 workstation startup screen" data-alt-ar="أزرار تحكم اللمس على شاشة تشغيل محطة M-13 على أندرويد" aria-label="Open screenshot: Touch controls on Android" data-i18n="aria-label" data-en="Open screenshot: Touch controls on Android" data-ar="افتح الصورة: أزرار اللمس على أندرويد">
+              <img src="assets/img/mobile.webp" alt="Android touch controls over the M-13 workstation startup screen" data-i18n="alt" data-en="Android touch controls over the M-13 workstation startup screen" data-ar="أزرار تحكم اللمس على شاشة تشغيل محطة M-13 على أندرويد" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Touch controls on Android</span><span class="t-ar" lang="ar">أزرار اللمس على أندرويد</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/apartment.webp" data-caption-en="The apartment after dark" data-caption-ar="الشقة بعد ما الدنيا تضلم" data-alt-en="Dark PS1-style apartment interior lit by a single ceiling lamp" data-alt-ar="جوّه شقة مظلمة بأسلوب بلايستيشن 1، نورها لمبة سقف واحدة" aria-label="Open screenshot: The apartment after dark" data-i18n="aria-label" data-en="Open screenshot: The apartment after dark" data-ar="افتح الصورة: الشقة بعد ما الدنيا تضلم">
+              <img src="assets/img/apartment.webp" alt="Dark PS1-style apartment interior lit by a single ceiling lamp" data-i18n="alt" data-en="Dark PS1-style apartment interior lit by a single ceiling lamp" data-ar="جوّه شقة مظلمة بأسلوب بلايستيشن 1، نورها لمبة سقف واحدة" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">The apartment after dark</span><span class="t-ar" lang="ar">الشقة بعد ما الدنيا تضلم</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/hide.webp" data-caption-en="Under the table" data-caption-ar="تحت الترابيزة" data-alt-en="A dark, pixelated view from a hiding spot under the table in the apartment" data-alt-ar="منظر مظلم ومبكسل من مخبأ تحت الترابيزة جوه الشقة" aria-label="Open screenshot: Under the table" data-i18n="aria-label" data-en="Open screenshot: Under the table" data-ar="افتح الصورة: تحت الترابيزة">
+              <img src="assets/img/hide.webp" alt="A dark, pixelated view from a hiding spot under the table in the apartment" data-i18n="alt" data-en="A dark, pixelated view from a hiding spot under the table in the apartment" data-ar="منظر مظلم ومبكسل من مخبأ تحت الترابيزة جوه الشقة" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Under the table</span><span class="t-ar" lang="ar">تحت الترابيزة</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/settings.webp" data-caption-en="Tune the sound and the CRT" data-caption-ar="إعدادات الصوت والشاشة" data-alt-en="Settings screen with Arabic controls for sound, PSX resolution, colours and dithering" data-alt-ar="شاشة الإعدادات بأدوات عربية للصوت ودقة PSX والألوان والديزرينج" aria-label="Open screenshot: Tune the sound and the CRT" data-i18n="aria-label" data-en="Open screenshot: Tune the sound and the CRT" data-ar="افتح الصورة: إعدادات الصوت والشاشة">
+              <img src="assets/img/settings.webp" alt="Settings screen with Arabic controls for sound, PSX resolution, colours and dithering" data-i18n="alt" data-en="Settings screen with Arabic controls for sound, PSX resolution, colours and dithering" data-ar="شاشة الإعدادات بأدوات عربية للصوت ودقة PSX والألوان والديزرينج" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Tune the sound and the CRT</span><span class="t-ar" lang="ar">إعدادات الصوت والشاشة</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/login.webp" data-caption-en="Workstation M-13 login" data-caption-ar="تسجيل الدخول لمحطة M-13" data-alt-en="The Arabic login screen for the local M-13 workstation" data-alt-ar="شاشة تسجيل الدخول العربية لمحطة العمل المحلية M-13" aria-label="Open screenshot: Workstation M-13 login" data-i18n="aria-label" data-en="Open screenshot: Workstation M-13 login" data-ar="افتح الصورة: تسجيل الدخول لمحطة M-13">
+              <img src="assets/img/login.webp" alt="The Arabic login screen for the local M-13 workstation" data-i18n="alt" data-en="The Arabic login screen for the local M-13 workstation" data-ar="شاشة تسجيل الدخول العربية لمحطة العمل المحلية M-13" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Workstation M-13 login</span><span class="t-ar" lang="ar">تسجيل الدخول لمحطة M-13</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+          <li class="shot-item reveal">
+            <button class="shot" type="button" data-full="assets/img/menu.webp" data-caption-en="Main menu" data-caption-ar="القائمة الرئيسية" data-alt-en="The Old Pc, Old Year main menu in Arabic over the dark apartment scene" data-alt-ar="القائمة الرئيسية للعبة Old Pc, Old Year بالعربي فوق مشهد الشقة المظلم" aria-label="Open screenshot: Main menu" data-i18n="aria-label" data-en="Open screenshot: Main menu" data-ar="افتح الصورة: القائمة الرئيسية">
+              <img src="assets/img/menu.webp" alt="The Old Pc, Old Year main menu in Arabic over the dark apartment scene" data-i18n="alt" data-en="The Old Pc, Old Year main menu in Arabic over the dark apartment scene" data-ar="القائمة الرئيسية للعبة Old Pc, Old Year بالعربي فوق مشهد الشقة المظلم" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="shot-cap" aria-hidden="true"><span class="t-en" lang="en">Main menu</span><span class="t-ar" lang="ar">القائمة الرئيسية</span></span>
+              <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================ ECHO IN 8 REALMS ============================ -->
+    <section class="section section--echo" id="echo" aria-labelledby="echo-title">
+      <div class="echo-bg" aria-hidden="true"></div>
+      <div class="container echo-inner">
+        <div class="echo-visual reveal" aria-hidden="true">
+          <div class="echo-ring">
+            <svg class="echo-orbit" viewBox="0 0 200 200" width="200" height="200" focusable="false">
+              <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(143,168,255,0.35)" stroke-width="1" stroke-dasharray="2 9"/>
+              <circle cx="100" cy="100" r="66" fill="none" stroke="rgba(143,168,255,0.18)" stroke-width="1"/>
+              <circle cx="182" cy="100" r="4" fill="#b7c8ff"/>
+              <circle cx="157.98" cy="157.98" r="3" fill="#8fa8ff"/>
+              <circle cx="100" cy="182" r="3.6" fill="#d6e0ff"/>
+              <circle cx="42.02" cy="157.98" r="2.6" fill="#8fa8ff"/>
+              <circle cx="18" cy="100" r="4.2" fill="#b7c8ff"/>
+              <circle cx="42.02" cy="42.02" r="2.8" fill="#8fa8ff"/>
+              <circle cx="100" cy="18" r="3.4" fill="#d6e0ff"/>
+              <circle cx="157.98" cy="42.02" r="3" fill="#8fa8ff"/>
+            </svg>
+            <span class="echo-numeral">VIII</span>
+          </div>
+          <p class="echo-visual-cap"><span class="mono">ECHO IN 8 REALMS</span></p>
+        </div>
+
+        <div class="echo-copy">
+          <p class="eyebrow eyebrow--blue reveal">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span class="t-en" lang="en">Up next at SideLight Studio</span>
+            <span class="t-ar" lang="ar">الجاي من سايدلايت ستوديو</span>
+          </p>
+          <div class="echo-status reveal">
+            <span class="badge badge--blue"><span class="t-en" lang="en">In development</span><span class="t-ar" lang="ar">قيد التطوير</span></span>
+            <span class="badge badge--outline"><span class="t-en" lang="en">Coming soon</span><span class="t-ar" lang="ar">قريبًا</span></span>
+          </div>
+          <h2 class="echo-title reveal" id="echo-title">Echo in 8 Realms</h2>
+          <p class="echo-lead reveal">
+            <span class="t-en" lang="en">Our next game is taking shape. Echo in 8 Realms is currently in development at SideLight Studio — and that's all we're ready to say for now.</span>
+            <span class="t-ar" lang="ar">لعبتنا الجاية بتاخد شكلها. Echo in 8 Realms بتتطوّر حاليًا في سايدلايت ستوديو — وده كل اللي جاهزين نقوله دلوقتي.</span>
+          </p>
+          <p class="echo-note reveal">
+            <span class="t-en" lang="en">No release date yet. Details will be revealed here when it's ready.</span>
+            <span class="t-ar" lang="ar">لسه مفيش تاريخ إصدار. هنكشف التفاصيل هنا أول ما تكون جاهزة.</span>
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn--echo" href="#union10">
+              <span class="t-en" lang="en">Play UNION10 while you wait</span><span class="t-ar" lang="ar">العب UNION10 لحد ما تجهز</span>
+              <svg class="icon dir-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== ABOUT =============================== -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span><span class="t-en" lang="en">The studio</span><span class="t-ar" lang="ar">الاستوديو</span></p>
+          <h2 class="section-title reveal" id="about-title"><span class="t-en" lang="en">About SideLight Studio</span><span class="t-ar" lang="ar">عن سايدلايت ستوديو</span></h2>
+          <p class="section-lead reveal">
+            <span class="t-en" lang="en">SideLight Studio is an independent game studio making atmospheric, story-driven games with Arabic front and centre. Our first release, UNION10 — Old Pc, Old Year, is out now on Android and Windows, and our next game, Echo in 8 Realms, is in development.</span>
+            <span class="t-ar" lang="ar">سايدلايت ستوديو استوديو ألعاب مستقل بيصنع ألعاب جوّانية وقصصية، والعربي في قلبها. أول إصداراتنا، UNION10 — Old Pc, Old Year، متاح دلوقتي على أندرويد وويندوز، ولعبتنا الجاية، Echo in 8 Realms، قيد التطوير.</span>
+          </p>
+          <ul class="pillars reveal" role="list">
+            <li class="pillar">
+              <span class="pillar-num" aria-hidden="true">01</span>
+              <div>
+                <h3><span class="t-en" lang="en">Independent</span><span class="t-ar" lang="ar">مستقلين</span></h3>
+                <p><span class="t-en" lang="en">A small team with direct control over every detail of the games.</span><span class="t-ar" lang="ar">فريق صغير وتحكم مباشر في كل تفصيلة في اللعبة.</span></p>
+              </div>
+            </li>
+            <li class="pillar">
+              <span class="pillar-num" aria-hidden="true">02</span>
+              <div>
+                <h3><span class="t-en" lang="en">Arabic first</span><span class="t-ar" lang="ar">العربي أولًا</span></h3>
+                <p><span class="t-en" lang="en">Arabic stories, characters and interfaces — not an afterthought.</span><span class="t-ar" lang="ar">قصص وشخصيات وواجهات عربية — مش حاجة مضافة على الآخر.</span></p>
+              </div>
+            </li>
+            <li class="pillar">
+              <span class="pillar-num" aria-hidden="true">03</span>
+              <div>
+                <h3><span class="t-en" lang="en">Horror &amp; mystery</span><span class="t-ar" lang="ar">رعب وغموض</span></h3>
+                <p><span class="t-en" lang="en">Old screens, dark rooms and secrets that don't stay buried.</span><span class="t-ar" lang="ar">شاشات قديمة، أوض غرقانة في الضلمة، وأسرار مش بتحب تفضل مدفونة.</span></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="credits-card reveal" aria-labelledby="credits-title">
+          <p class="credits-kicker mono">UNION10 · OLD PC, OLD YEAR</p>
+          <h3 class="credits-title" id="credits-title"><span class="t-en" lang="en">Credits</span><span class="t-ar" lang="ar">فريق العمل</span></h3>
+          <dl class="credits-list">
+            <div class="credit-row">
+              <dt><span class="t-en" lang="en">Developers</span><span class="t-ar" lang="ar">التطوير</span></dt>
+              <dd>Ent2am &amp; hzm.v</dd>
+            </div>
+            <div class="credit-row">
+              <dt><span class="t-en" lang="en">Testing</span><span class="t-ar" lang="ar">الاختبار</span></dt>
+              <dd>Blackbar</dd>
+            </div>
+            <div class="credit-row">
+              <dt><span class="t-en" lang="en">Special thanks</span><span class="t-ar" lang="ar">شكر خاص</span></dt>
+              <dd>mikha · <span lang="ar">سيرفر برج الجوهرة</span></dd>
+            </div>
+            <div class="credit-row">
+              <dt><span class="t-en" lang="en">A game by</span><span class="t-ar" lang="ar">من إنتاج</span></dt>
+              <dd>SideLight Studio</dd>
+            </div>
+          </dl>
+          <img class="credits-logo" src="assets/brand/logo-wordmark.webp" alt="SideLight Studio" width="934" height="226" loading="lazy" decoding="async">
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- =============================== FOOTER =============================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/logo-mark.webp" alt="" width="42" height="40" loading="lazy" decoding="async">
+        <div>
+          <p class="footer-name">SIDE<span>LIGHT</span> STUDIO</p>
+          <p class="footer-tag"><span class="t-en" lang="en">Games from the edge of the light.</span><span class="t-ar" lang="ar">ألعاب من على حدّ الضوء.</span></p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation" data-i18n="aria-label" data-en="Footer navigation" data-ar="روابط الفوتر">
+        <a href="#union10">UNION10</a>
+        <a href="#screenshots"><span class="t-en" lang="en">Screenshots</span><span class="t-ar" lang="ar">صور من اللعبة</span></a>
+        <a href="#echo">Echo in 8 Realms</a>
+        <a href="#download"><span class="t-en" lang="en">Download</span><span class="t-ar" lang="ar">تحميل</span></a>
+        <a href="#about"><span class="t-en" lang="en">Studio</span><span class="t-ar" lang="ar">الاستوديو</span></a>
+      </nav>
+      <p class="footer-copy">
+        <span class="t-en" lang="en">© 2026 SideLight Studio. All rights reserved.</span>
+        <span class="t-ar" lang="ar">© 2026 سايدلايت ستوديو. جميع الحقوق محفوظة.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================== LIGHTBOX ============================== -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-shell">
+      <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close screenshot viewer" data-i18n="aria-label" data-en="Close screenshot viewer" data-ar="إغلاق عارض الصور">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous screenshot" data-i18n="aria-label" data-en="Previous screenshot" data-ar="الصورة السابقة">
+        <svg class="icon dir-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <figure class="lb-figure">
+        <img class="lb-img" id="lb-img" alt="" decoding="async">
+        <figcaption class="lb-bar">
+          <span class="lb-caption" id="lightbox-caption"><span class="t-en" lang="en"></span><span class="t-ar" lang="ar"></span></span>
+          <span class="lb-count" id="lb-count" aria-live="polite"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next screenshot" data-i18n="aria-label" data-en="Next screenshot" data-ar="الصورة التالية">
+        <svg class="icon dir-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>

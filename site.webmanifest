@@ -1,0 +1,22 @@
+{
+  "name": "SideLight Studio",
+  "short_name": "SideLight",
+  "description": "Games from the edge of the light.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#050a0c",
+  "theme_color": "#060d10",
+  "icons": [
+    {
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
